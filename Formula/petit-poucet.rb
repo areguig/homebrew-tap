@@ -1,7 +1,6 @@
 class PetitPoucet < Formula
   desc "Shared Markdown memory for coding agents, served over MCP"
   homepage "https://areguig.github.io/petit-poucet/"
-  version "0.8.0"
   license "Apache-2.0"
 
   livecheck do
@@ -9,7 +8,7 @@ class PetitPoucet < Formula
     strategy :github_latest
   end
 
-  base = "https://github.com/areguig/petit-poucet/releases/download/v#{version}"
+  base = "https://github.com/areguig/petit-poucet/releases/download/v0.8.0"
 
   on_macos do
     on_arm do
