@@ -1,0 +1,48 @@
+name: Update
+
+# A project's release workflow sends a "release" dispatch; the schedule catches any release it missed.
+on:
+  repository_dispatch:
+    types: [release]
+  workflow_dispatch:
+    inputs:
+      project:
+        description: Project to update
+        type: choice
+        options: [all, petit-poucet, lair, ekiben]
+        default: all
+  schedule:
+    - cron: "17 */6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Rewrite for the latest releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROJECT: ${{ github.event.client_payload.project || inputs.project || 'all' }}
+        run: scripts/update.sh "$PROJECT"
+      - name: Commit
+        id: commit
+        run: |
+          if git diff --quiet; then echo "Already up to date"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Update $(git diff --cached --name-only | xargs -n1 basename | sed 's/\.rb$//' | paste -sd, -)"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Test
+        if: steps.commit.outputs.changed == 'true'
+        run: scripts/test.sh
+      - name: Push
+        if: steps.commit.outputs.changed == 'true'
+        run: git pull --rebase && git push
