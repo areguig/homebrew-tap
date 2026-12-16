@@ -1,6 +1,6 @@
 cask "ekiben" do
-  version "1.1.0"
-  sha256 "6672e1f3436b926c11fb0d57c8275b51b08cdbde39b0c1582bbb7b10f4735cc3"
+  version "1.1.1"
+  sha256 "651f38e4f82641b010ec74b4272f6ac18fc42649c12c511e2619b84e92609b73"
 
   url "https://github.com/areguig/ekiben/releases/download/v#{version}/Ekiben-v#{version}.dmg"
   name "Ekiben"
