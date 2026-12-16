@@ -3,6 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 brew tap areguig/tap "$PWD"
+brew trust --tap areguig/tap
 brew audit --strict --online --tap areguig/tap
 for f in Formula/*.rb; do
   n=areguig/tap/$(basename "$f" .rb)
