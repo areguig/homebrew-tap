@@ -101,7 +101,7 @@ cask "ekiben" do
 
   url "https://github.com/areguig/ekiben/releases/download/v#{version}/Ekiben-v#{version}.dmg"
   name "Ekiben"
-  desc "Menu bar your AI agents fill with widget cards over MCP"
+  desc "Widgets for your numbers and statuses in the menu bar"
   homepage "https://areguig.github.io/ekiben/"
 
   livecheck do
@@ -109,6 +109,7 @@ cask "ekiben" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :sequoia
 
