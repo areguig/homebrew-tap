@@ -8,6 +8,8 @@ brew install --cask areguig/tap/lair        # macOS app, Apple silicon, macOS 15
 brew install --cask areguig/tap/ekiben      # macOS app, Apple silicon, macOS 15+
 ```
 
+Homebrew 7 only loads trusted taps: a fully qualified `brew install areguig/tap/…` trusts that one entry (it may ask first). To trust the whole tap: `brew trust --tap areguig/tap`.
+
 | Project | Type | Source |
 | --- | --- | --- |
 | [petit-poucet](https://github.com/areguig/petit-poucet) | Formula | release binaries |
