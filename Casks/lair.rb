@@ -1,6 +1,6 @@
 cask "lair" do
-  version "0.5.0"
-  sha256 "f908800321af2f3581d4da7d762f79dff3c1e0ae52a14e0ca1c20109423a84c4"
+  version "0.6.0"
+  sha256 "395eb8cacc57c27e397cce0e580a2fb7d74bcd6a3768ac9f4d068cba62a7b018"
 
   url "https://github.com/areguig/lair/releases/download/v#{version}/Lair-v#{version}.dmg"
   name "Lair"
