@@ -1,6 +1,6 @@
 class PetitPoucet < Formula
   desc "Shared Markdown memory for coding agents, served over MCP"
-  homepage "https://areguig.github.io/petit-poucet/"
+  homepage "https://petit-poucet.hacklee.dev/"
   license "Apache-2.0"
 
   livecheck do

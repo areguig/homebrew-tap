@@ -5,7 +5,7 @@ cask "ekiben" do
   url "https://github.com/areguig/ekiben/releases/download/v#{version}/Ekiben-v#{version}.dmg"
   name "Ekiben"
   desc "Widgets for your numbers and statuses in the menu bar"
-  homepage "https://areguig.github.io/ekiben/"
+  homepage "https://ekiben.hacklee.dev/"
 
   livecheck do
     url :url

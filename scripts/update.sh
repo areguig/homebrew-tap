@@ -17,7 +17,7 @@ petit_poucet() {
   cat > Formula/petit-poucet.rb <<RUBY
 class PetitPoucet < Formula
   desc "Shared Markdown memory for coding agents, served over MCP"
-  homepage "https://areguig.github.io/petit-poucet/"
+  homepage "https://petit-poucet.hacklee.dev/"
   license "Apache-2.0"
 
   livecheck do
@@ -70,7 +70,7 @@ cask "lair" do
   url "https://github.com/areguig/lair/releases/download/v#{version}/Lair-v#{version}.dmg"
   name "Lair"
   desc "Menu bar app to talk with coding agents by voice, all speech on-device"
-  homepage "https://areguig.github.io/lair/"
+  homepage "https://lair.hacklee.dev/"
 
   livecheck do
     url :url
@@ -102,7 +102,7 @@ cask "ekiben" do
   url "https://github.com/areguig/ekiben/releases/download/v#{version}/Ekiben-v#{version}.dmg"
   name "Ekiben"
   desc "Widgets for your numbers and statuses in the menu bar"
-  homepage "https://areguig.github.io/ekiben/"
+  homepage "https://ekiben.hacklee.dev/"
 
   livecheck do
     url :url

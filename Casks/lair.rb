@@ -5,7 +5,7 @@ cask "lair" do
   url "https://github.com/areguig/lair/releases/download/v#{version}/Lair-v#{version}.dmg"
   name "Lair"
   desc "Menu bar app to talk with coding agents by voice, all speech on-device"
-  homepage "https://areguig.github.io/lair/"
+  homepage "https://lair.hacklee.dev/"
 
   livecheck do
     url :url
