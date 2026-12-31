@@ -8,27 +8,27 @@ class PetitPoucet < Formula
     strategy :github_latest
   end
 
-  base = "https://github.com/areguig/petit-poucet/releases/download/v0.9.0"
+  base = "https://github.com/areguig/petit-poucet/releases/download/v0.9.1"
 
   on_macos do
     on_arm do
       url "#{base}/petit-poucet-aarch64-apple-darwin"
-      sha256 "c9284b97c7ffe7ebc949397180dd6baccc36066e806f161b7115b4908599f5ce"
+      sha256 "a6b0bbbc57ff6ae37fd0950cf7d2f51ba1633c25a44daa94abc387374fc1378f"
     end
     on_intel do
       url "#{base}/petit-poucet-x86_64-apple-darwin"
-      sha256 "d190fd3b63e028ab8058b7c52fb264b7a80dca782b696e4091170e78948ba388"
+      sha256 "272b90ee27a665f339b8682a492248da6c0bbcbe3251307eea5f85000d6b7d4f"
     end
   end
 
   on_linux do
     on_arm do
       url "#{base}/petit-poucet-aarch64-unknown-linux-musl"
-      sha256 "fa8be0f8120c579881e76670b6f72d487fe726b952750698b1c52d86089bc541"
+      sha256 "0de5de8edfa0d925c1eb953d45c839136eb0136ace2006b1360a0cc276becf11"
     end
     on_intel do
       url "#{base}/petit-poucet-x86_64-unknown-linux-musl"
-      sha256 "2e52ba80133a2d76bbf1e6c9e6dfb70ad3abc5c39f5f4cfe3ef9f71d3d615efc"
+      sha256 "b220e48cb6dcf5d546293d388ee8da851c0015e0568fe25061d1258224d0dd05"
     end
   end
 
